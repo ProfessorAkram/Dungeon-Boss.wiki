@@ -19,7 +19,7 @@ The system will be designed on a **context-matching system** based on:
 - The *personality of the NPC*
 - The *current emotional state*
 
-## System Mechanics
+## ⚙️ System Mechanics
 Each encounter may involve different **Problem Types** (Technical, People, or Mixed), and the player must first **identify the correct problem type** before selecting the appropriate **Method(s)** (e.g., Creativity, Humor, Logic, Intelligence, etc.). The outcome will be influenced by the **NPC’s Mood** and **NPC Trait preferences**.
 
 | **Attribute**       | **Description**                              |
