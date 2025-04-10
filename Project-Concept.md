@@ -88,7 +88,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ## **6. Other Features**  
 
-## **Key Features**:  
+### **Key Features**:  
   - **Context-Based Dialogue System**: Each NPC responds differently depending on your tone and their personality  
   - **Leadership Growth Paths**: Players unlock titles and abilities based on dominant trait (e.g., “Witty Boss,” “Creative Visionary,” “Strategic Director”)  
   - **Replayability**: New NPCs, random problem generation, branching dialogue paths  
