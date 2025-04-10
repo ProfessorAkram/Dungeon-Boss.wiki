@@ -1,13 +1,14 @@
 ## Leadership Framework (Gameplay Loop)
 The gameplay loop is made up of: 
 
-### 🧩 1. **Problem Type**: Every dilemma is tagged with one or two **types**:
+### 🧩 1. **Problem Type**
+Every dilemma is tagged with one or two **types**:
 - **Technical** – Bugs, broken tools, missed deadlines
 - **People** – Team arguments, emotional burnout, social misunderstandings
 - **Mixed** – Something like “IT won’t fix the issue because of a conflict with Marketing”
 
-### 🧠 2. **Response Styles** (you pick one during an encounter):
-These are your leadership values/traits:
+### 🧠 2. **Response Styles**:
+During each encounter player chooses two or more response styles. These are your leadership values/traits:
 - **Humor** – De-escalates tension, boosts morale
 - **Creativity** – Reframes the situation, finds new paths
 - **Intelligence** – Offers logic, data, or domain expertise
