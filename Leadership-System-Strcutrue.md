@@ -28,6 +28,16 @@ For every problem that the player encounters, the effectiveness will be determin
 | **Vision**    | Focused on big ideas or long-term goals | Innovation, progress, future thinking      | Tie into purpose, big picture, mission            |
 | **Security**  | Fearful or risk-averse mindset        | Safety, control, risk reduction             | Reduce risk, offer assurance, steady plan         |
 
+#### **How to Use in Gameplay**
+Each NPC has one active Perspective keyword at the moment of an encounter.
+
+- Dialogue, behavior, or visual clues help the player deduce the keyword.
+
+- The player frames their solution or argument to match this perspective, using different tools (logic, humor, creativity, delegation, etc.)
+
+- Correct alignment = higher success rate.
+
+
 ### 🎭 **Core NPC Moods**
 
 | **Mood**      | **Short Description**                     | **Emotional State**          | **Player Tactic**                                  |
@@ -39,10 +49,6 @@ For every problem that the player encounters, the effectiveness will be determin
 | **Furious**   | Extremely angry, hard to reach            | Hostile, intense             | De-escalate, validate feelings, don’t push too hard |
 | **Dismissive**| Doesn’t take the problem seriously        | Disengaged, sarcastic        | Reframe the stakes, make it personal or engaging    |
 | **Defensive** | Feels personally attacked or exposed      | Guarded, resistant           | Lower confrontation, shift focus, build trust       |
-
-
-
-
 
 ### 🧩 How Moods Interact with Gameplay
 
