@@ -7,7 +7,7 @@
 
 ---
 
-### **1. Player Control**  
+## **1. Player Control**  
 In this game, you control a **middle-manager Dungeon Boss** who oversees operations in a fantasy dungeon.  
 - **Controller Type**: Mouse and keyboard (or touchscreen for mobile)  
 - **Perspective**: Isometric or top-down (like *Two Point Hospital* or *Hades* hub)  
@@ -16,7 +16,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ---
 
-### **2. Game Mechanics**  
+## **2. Game Mechanics**  
 
 - **Core Mechanics**:  
   - Dialogue choice (Humor / Creativity / Intelligence responses)  
@@ -52,7 +52,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ---
 
-### **3. Game Loop**  
+## **3. Game Loop**  
 
 - **Initial Action**: Start your shift; review the Dungeon Bulletin Board for issues  
 - **Player Decision**: Choose which issue to handle and how (Humor, Creativity, Intelligence)  
@@ -62,7 +62,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ---
 
-### **4. Sound & Effects**  
+## **4. Sound & Effects**  
 
 - **Action Sound Effects**: Scrolls opening, sighs of relief or groans, laughter or gasps depending on response  
 - **Environmental Sounds**: Bubbling lava, dripping water, distant screams, fantasy background music with comedic tone  
