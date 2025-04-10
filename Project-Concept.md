@@ -10,7 +10,7 @@
 ## **1. Player Control**  
 In this game, you control a **middle-manager Dungeon Boss** who oversees operations in a fantasy dungeon.  
 - **Controller Type**: Mouse and keyboard (or touchscreen for mobile)  
-- **Perspective**: Isometric or top-down (like *Two Point Hospital* or *Hades* hub)  
+- **Perspective:** Side-scroller / 2.5D perspective 
 - **Basic Actions**: Click to move, select NPCs, read issues, choose leadership responses  
 - **Special Interactions**: Interview staff, investigate problems, hold team meetings, manage resources
 
