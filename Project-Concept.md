@@ -18,13 +18,13 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ## **2. Game Mechanics**  
 
-- **Core Mechanics**:  
+### **Core Mechanics**:  
   - Dialogue choice (Humor / Creativity / Intelligence responses)  
   - NPC observation and relationship building  
   - Problem analysis: determine if it’s a Technical, People, or Mixed issue  
   - Time/resource management (limited actions per day)  
 
-- **Resources**:  
+### **Resources**:  
   - **Energy Points** – how many actions you can take each day  
   - **Trust Points** – track how much NPCs respect you  
   - **Dungeon Funds** – budget to spend on solutions (e.g., repairs, team outings)  
@@ -34,7 +34,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
   - **Action Limitations**: You can only handle 3–5 issues per day  
   - **Penalties for Failure**: Lose Trust, risk dungeon chaos (hero invasions, staff quitting), lose Funds  
 
-- **Conflict**:  
+### **Conflict**:  
   - Workplace drama (goblins angry about overtime)  
   - Hero invasions (due to sloppy traps)  
   - Tech failure (magic orb server is down)  
@@ -45,7 +45,7 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
   - Limited staff skills  
   - Daily time cycle  
 
-- **Outcomes**:  
+### **Outcomes**:  
   - **Winning Conditions**: Maintain a functioning dungeon and reach a high leadership rating  
   - **Failure Conditions**: Lose control (staff mutiny or dungeon collapse)  
   - **Rewards**: Unlock new dungeon levels, gain title upgrades (e.g., “Dungeon Director”), special events  
@@ -74,9 +74,9 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ---
 
-### **5. User Interface**  
+## **5. User Interface**  
 
-- **Main UI Elements**:  
+### **Main UI Elements**:  
   - Energy bar  
   - Trust meter  
   - Daily planner (schedule of issues to solve)  
@@ -86,9 +86,9 @@ In this game, you control a **middle-manager Dungeon Boss** who oversees operati
 
 ---
 
-### **6. Other Features**  
+## **6. Other Features**  
 
-- **Key Features**:  
+## **Key Features**:  
   - **Context-Based Dialogue System**: Each NPC responds differently depending on your tone and their personality  
   - **Leadership Growth Paths**: Players unlock titles and abilities based on dominant trait (e.g., “Witty Boss,” “Creative Visionary,” “Strategic Director”)  
   - **Replayability**: New NPCs, random problem generation, branching dialogue paths  
